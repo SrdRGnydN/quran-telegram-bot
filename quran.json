@@ -1,0 +1,44 @@
+[
+  {
+    "number": 1,
+    "name": "Al-Fatihah",
+    "name_tr": "Fatiha",
+    "verses": [
+      {
+        "ar": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ",
+        "tr": "Rahman ve Rahîm olan Allah’ın adıyla."
+      },
+      {
+        "ar": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ",
+        "tr": "Hamd, âlemlerin Rabbi Allah’a mahsustur."
+      },
+      {
+        "ar": "الرَّحْمَٰنِ الرَّحِيمِ",
+        "tr": "O, rahman ve rahîmdir."
+      },
+      {
+        "ar": "مَالِكِ يَوْمِ الدِّينِ",
+        "tr": "Din gününün sahibidir."
+      },
+      {
+        "ar": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ",
+        "tr": "Yalnız sana ibadet ederiz ve yalnız senden yardım dileriz."
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "name": "Al-Baqarah",
+    "name_tr": "Bakara",
+    "verses": [
+      {
+        "ar": "الم",
+        "tr": "Elif Lâm Mîm"
+      },
+      {
+        "ar": "ذَٰلِكَ الْكِتَابُ لَا رَيْبَ فِيهِ",
+        "tr": "Bu kitap, kendisinde asla şüphe olmayan bir rehberdir."
+      }
+    ]
+  }
+]
